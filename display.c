@@ -15,7 +15,7 @@ display()
 	}
 	sym[0].s=sym[11].s=sym[22].s=sym[33].s=sym[44].s=sym[55].s=sym[66].s=sym[77].s=sym[88].s=sym[99].s=arr[swapping()];
 	if(j==2||j!=5||j!=0)
-	  sym[7].s=sym[33].s=sym[25].s=sym[65].s='&';
+	  sym[7].s=sym[25].s=sym[65].s='&';
 	  system("cls");
 printf("\t+---------------------------------------------------------------------+\n");
 printf("\t|  90  |  91  |  92  |  93  |  94  |  95  |  96  |  97  |  98  |  99  |\n");
